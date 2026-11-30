@@ -21,15 +21,18 @@ const THEMES = {
   },
 };
 
-const STACK = [
-  { name: "Godot", color: "#478cbf", h: 0.92 },
-  { name: "JavaScript", color: "#f7df1e", h: 1.0 },
-  { name: "Python", color: "#3776ab", h: 0.96 },
+const STACK = [  // height = how much I use it (30/11/2026: Python ~50 projects, Godot 6, Rust 2, JS dashboards, Source maps)
+  { name: "Python", color: "#3776ab", h: 1.0 },
+  { name: "Godot", color: "#478cbf", h: 0.9 },
   { name: "Linux · VPS", color: "#fcc624", h: 0.84 },
-  { name: "Rust", color: "#dea584", h: 0.62 },
-  { name: "Node.js", color: "#5fa04e", h: 0.68 },
-  { name: "React", color: "#61dafb", h: 0.52 },
-  { name: "Blender", color: "#e87d0d", h: 0.42 },
+  { name: "JavaScript", color: "#f7df1e", h: 0.78 },
+  { name: "FastAPI", color: "#009688", h: 0.7 },
+  { name: "SQLite", color: "#4fa8d8", h: 0.62 },
+  { name: "Hammer · Source", color: "#f05a28", h: 0.56 },
+  { name: "Rust", color: "#dea584", h: 0.5 },
+  { name: "Node.js", color: "#5fa04e", h: 0.44 },
+  { name: "Blender", color: "#e87d0d", h: 0.38 },
+  { name: "React", color: "#61dafb", h: 0.32 },
 ];
 
 // ---------- helpers ----------
@@ -123,18 +126,19 @@ function header(t) {
 
 // ---------- 2. stack city ----------
 function stack(t) {
-  const W = 1200, H = 470;
-  const B = projector(285, 250, [30, 8], [-14, 10], 1);
+  const W = 1200, H = 520;
+  const B = projector(215, 262, [30, 8], [-14, 10], 1);
   const P = (x, y, z = 0) => B(x, y, z + 6);
-  const slots = STACK.map((_, i) => [i * (19.8 / (STACK.length - 1)), 0]);  // same street length whatever the number of towers
+  const STEP = 2.6, LEN = (STACK.length - 1) * STEP + 3.8;  // street grows with the number of towers
+  const slots = STACK.map((_, i) => [i * STEP, 0]);
   const order = STACK.map((s, i) => ({ ...s, x: slots[i][0], y: slots[i][1], i }));
   const sorted = [...order].sort((a, b) => a.x + a.y - (b.x + b.y));
   const MAXH = 180;
   // ground plate
-  const ground = prism(B, -1, -1, 23.6, 4, 6, { top: t.tile, left: t.tileEdge, right: shade(t.tileEdge, -0.15), edge: t.edge, edgeOp: 0.15 });
+  const ground = prism(B, -1, -1, LEN, 4, 6, { top: t.tile, left: t.tileEdge, right: shade(t.tileEdge, -0.15), edge: t.edge, edgeOp: 0.15 });
   const grid = [];
-  for (let k = 0; k <= 23; k++) grid.push(`<line x1="${f(P(-1 + k, -1)[0])}" y1="${f(P(-1 + k, -1)[1])}" x2="${f(P(-1 + k, 3)[0])}" y2="${f(P(-1 + k, 3)[1])}"/>`);
-  for (let k = 0; k <= 4; k++) grid.push(`<line x1="${f(P(-1, -1 + k)[0])}" y1="${f(P(-1, -1 + k)[1])}" x2="${f(P(22.6, -1 + k)[0])}" y2="${f(P(22.6, -1 + k)[1])}"/>`);
+  for (let k = 0; k <= Math.floor(LEN); k++) grid.push(`<line x1="${f(P(-1 + k, -1)[0])}" y1="${f(P(-1 + k, -1)[1])}" x2="${f(P(-1 + k, 3)[0])}" y2="${f(P(-1 + k, 3)[1])}"/>`);
+  for (let k = 0; k <= 4; k++) grid.push(`<line x1="${f(P(-1, -1 + k)[0])}" y1="${f(P(-1, -1 + k)[1])}" x2="${f(P(LEN - 1, -1 + k)[0])}" y2="${f(P(LEN - 1, -1 + k)[1])}"/>`);
   const towers = sorted.map((s) => {
     const h = 6 + s.h * MAXH;
     const T = (x, y, z) => P(x, y, z);
