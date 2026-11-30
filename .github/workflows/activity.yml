@@ -20,8 +20,11 @@ jobs:
       - name: Commit if the artwork changed
         run: |
           git diff --quiet assets && exit 0
+          # adresse nouvelle à chaque dessin : le navigateur et GitHub ne servent plus l'ancienne image en cache
+          V=$(date -u +%Y%m%d%H%M)
+          sed -i -E "s#assets/(activity-(dark|light)\.svg)(\?v=[0-9]+)?#assets/?v=$V#g" README.md
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets
+          git add assets README.md
           git commit -m "Refresh contribution calendar"
           git push

@@ -19,6 +19,6 @@
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
-  <img src="assets/activity-light.svg" alt="Contribution activity over the last 12 months" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg?v=202611300300">
+  <img src="assets/activity-light.svg?v=202611300300" alt="Contribution activity over the last 12 months" width="100%">
 </picture>
