@@ -1,5 +1,7 @@
-<h2 align="center">Hi 👋, I'm Julien</h2>
-<p align="center">French developer · level design · 3D worlds · automation</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" alt="Julien — developer · level design · 3D worlds · automation" width="100%">
+</picture>
 
 <p align="center">
   <a href="https://m4dara.xyz"><img src="https://img.shields.io/badge/m4dara.xyz-111111?style=flat-square" alt="m4dara.xyz" /></a>
@@ -10,12 +12,12 @@
 - ⚙️ Automation and self-hosted services running 24/7 on my VPS
 - 🤖 AI-assisted development
 
-<p>
-  <img src="https://img.shields.io/badge/Godot-478CBF?style=flat-square&logo=godotengine&logoColor=white" alt="Godot" />
-  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white" alt="Blender" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img src="assets/stack-light.svg" alt="Stack: Godot, JavaScript, Linux / VPS, Rust, Node.js, React, Blender" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
+  <img src="assets/activity-light.svg" alt="Contribution activity over the last 12 months" width="100%">
+</picture>
