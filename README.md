@@ -11,6 +11,7 @@
 - 🌐 Web and 3D, from interfaces to interactive experiences
 - ⚙️ Automation and self-hosted services running 24/7 on my VPS
 - 🤖 AI-assisted development
+- 📈 **PolyFarm**: a liquidity-rewards bot for Polymarket (Python, asyncio, FastAPI, SQLite), running 24/7 on my VPS
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
