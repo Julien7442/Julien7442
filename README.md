@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg?v=202612040519">
-  <img src="assets/header-light.svg?v=202612040519" alt="Julien — developer · level design · 3D worlds · automation" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg?v=202612051327">
+  <img src="assets/header-light.svg?v=202612051327" alt="Julien — developer · level design · 3D worlds · automation" width="100%">
 </picture>
 
 <p align="center">
@@ -14,11 +14,11 @@
 - 📈 **PolyFarm**: a liquidity-rewards bot for Polymarket (Python, asyncio, FastAPI, SQLite), running 24/7 on my VPS
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg?v=202612040519">
-  <img src="assets/stack-light.svg?v=202612040519" alt="Stack: Python, Godot, Linux / VPS, JavaScript, FastAPI, SQLite, Hammer (Source), Rust, Node.js, Blender, React" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg?v=202612051327">
+  <img src="assets/stack-light.svg?v=202612051327" alt="Stack: Python, Godot, Linux / VPS, JavaScript, FastAPI, SQLite, Hammer (Source), Rust, Node.js, Blender, React" width="100%">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg?v=202612040519">
-  <img src="assets/activity-light.svg?v=202612040519" alt="Contribution activity over the last 12 months" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg?v=202612051327">
+  <img src="assets/activity-light.svg?v=202612051327" alt="Contribution activity over the last 12 months" width="100%">
 </picture>
